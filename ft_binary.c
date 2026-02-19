@@ -6,7 +6,7 @@ int str_len(char *str){
     }
     return i;
 }
-int put_num(char n){
+int change_char_dec(char n){
     n -= '0';
     return n;
 }
@@ -36,7 +36,7 @@ int main(int argc, char *argv[]){
         while(argv[1][i] != '\0'){
       
             if(argv[1][i] == '0' || argv[1][i] == '1'){
-                weight += put_num(argv[1][i]) * square(2, help_weight);
+                weight += change_chat_dec(argv[1][i]) * square(2, help_weight);
                 help_weight--;
                 i++;
             }
