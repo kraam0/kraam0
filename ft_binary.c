@@ -36,7 +36,7 @@ int main(int argc, char *argv[]){
         while(argv[1][i] != '\0'){
       
             if(argv[1][i] == '0' || argv[1][i] == '1'){
-                weight += change_chat_dec(argv[1][i]) * square(2, help_weight);
+                weight += change_char_dec(argv[1][i]) * square(2, help_weight);
                 help_weight--;
                 i++;
             }
